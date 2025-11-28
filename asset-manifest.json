@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/NowRate/static/css/main.666646ca.css",
+    "main.js": "/NowRate/static/js/main.a772e342.js",
+    "index.html": "/NowRate/index.html",
+    "main.666646ca.css.map": "/NowRate/static/css/main.666646ca.css.map",
+    "main.a772e342.js.map": "/NowRate/static/js/main.a772e342.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.666646ca.css",
+    "static/js/main.a772e342.js"
+  ]
+}
