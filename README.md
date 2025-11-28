@@ -51,6 +51,13 @@ You can get a free API key by signing up at [exchangerate-api.com](https://www.e
 
 ---
 
+## 🌐 Live Demo
+```
+https://mohsen2020zm.github.io/NowRate
+```
+
+---
+
 ## 📄 License
 
 This project is licensed under the **MIT License** – feel free to use, modify, and share it.
