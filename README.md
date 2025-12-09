@@ -20,7 +20,7 @@
 To run NowRate locally, follow these steps:
 
 ```bash
-git clone https://github.com/your-username/NowRate.git
+git clone https://github.com/mohsen2020zm/NowRate
 cd NowRate
 npm install
 npm start
